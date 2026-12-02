@@ -17,11 +17,16 @@ High school student in Türkiye preparing to study computer science in Europe. I
 - API design, automated testing and continuous integration
 - Algorithms and educational software
 
-## Planned work
+## Browser prototypes
 
-- Abroad Application Tracker — university application and deadline management.
-- Turkish Morphology Playground — interactive exploration of Turkish suffix rules.
-- Algorithm Visualizer — interactive demonstrations of graph search algorithms.
+| Project | Scope |
+| --- | --- |
+| [Abroad Application Tracker](docs/applications.html) | Local application records, deadlines and document checklists. |
+| [Turkish Morphology Playground](docs/morphology.html) | Interactive noun inflection using the Python engine in the browser. |
+| [Turkish Proverbs Explorer](docs/proverbs.html) | Search and explore the existing proverb dataset. |
+| [Algorithm Visualizer](docs/algorithms.html) | Visual comparison of BFS, DFS, Dijkstra and A* on a grid. |
+
+[Demo source and setup instructions](docs/README.md). The static prototypes are prepared for GitHub Pages; hosted availability has not yet been verified.
 
 ## Languages
 
