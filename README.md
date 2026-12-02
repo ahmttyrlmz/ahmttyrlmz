@@ -1,37 +1,28 @@
-<h1 align="center">Ahmet Yorulmaz</h1>
+# Ahmet Yorulmaz
 
-<p align="center">
-  Software developer from Turkey<br>
-  Building practical tools for Turkish and international users
-</p>
+High school student in Türkiye preparing to study computer science in Europe. I build practical software for language learning and student needs, with an emphasis on readable code, testing and documentation.
 
----
+[LinkedIn](https://www.linkedin.com/in/ahmttyrlmz/)
 
-### About me
+## Selected projects
 
-I am a final-year high school student preparing to study Computer Science in Europe. Most of my work is related to the Turkish language and culture: I build software that makes them more accessible to people around the world, as well as tools that help Turkish students with problems I face myself.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Turkish Suffix Engine](https://github.com/ahmttyrlmz/turkish-suffix-engine) | Rule-based Turkish word inflection with step-by-step explanations and a command-line interface. | Python, pytest |
+| [Turkish Proverbs API](https://github.com/ahmttyrlmz/turkish-proverbs-api) | REST API for Turkish proverbs, English translations and searchable cultural context. | Python, FastAPI, Docker |
 
-I care about writing code that is readable, tested and well documented.
+## Technical interests
 
-### Projects
+- Natural language processing and computational linguistics
+- API design, automated testing and continuous integration
+- Algorithms and educational software
 
-**[Turkish Suffix Engine](https://github.com/ahmttyrlmz/turkish-suffix-engine)**<br>
-A Python library that inflects Turkish words using the grammatical rules of the language, including vowel harmony, consonant mutation and buffer consonants. It explains every step it takes, which also makes it useful for people learning Turkish.<br>
-`Python` `pytest` `GitHub Actions`
+## Planned work
 
-**[Turkish Proverbs API](https://github.com/ahmttyrlmz/turkish-proverbs-api)**<br>
-A REST API that serves Turkish proverbs with literal translations, English equivalents and explanations of their meaning. Search works with or without Turkish characters.<br>
-`Python` `FastAPI` `Docker` `GitHub Actions`
+- Abroad Application Tracker — university application and deadline management.
+- Turkish Morphology Playground — interactive exploration of Turkish suffix rules.
+- Algorithm Visualizer — interactive demonstrations of graph search algorithms.
 
-**Abroad Application Tracker** (in development)<br>
-A web application that helps students manage university applications, deadlines and required documents in one place.
+## Languages
 
-### Currently
-
-- Preparing my applications to universities in Europe
-- Developing the Abroad Application Tracker
-- Learning more about software design and automated testing
-
-### Languages
-
-Turkish (native) and English
+Turkish (native) and English.
