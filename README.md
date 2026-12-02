@@ -2,7 +2,7 @@
 
 High school student in Türkiye preparing to study computer science in Europe. I build practical software for language learning and student needs, with an emphasis on readable code, testing and documentation.
 
-[LinkedIn](https://www.linkedin.com/in/ahmttyrlmz/) · [Portfolio source](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io)
+[LinkedIn](https://www.linkedin.com/in/ahmttyrlmz/) · [Interactive portfolio](https://ahmttyrlmz.github.io/) · [Portfolio source](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io)
 
 ## Selected projects
 
@@ -29,7 +29,7 @@ High school student in Türkiye preparing to study computer science in Europe. I
 | [Compression Lab](https://github.com/ahmttyrlmz/compression-lab) | Lossless RLE and Huffman compression with round-trip checks. |
 | [Network Freedom](https://github.com/ahmttyrlmz/network-freedom) | DNS, TCP and TLS diagnostic command-line toolkit. |
 
-The browser projects have dedicated repositories and are prepared for GitHub Pages. Hosted availability has not yet been verified.
+The [interactive portfolio](https://ahmttyrlmz.github.io/) brings browser demonstrations together in one site. The REST API and native networking toolkit have labelled browser simulations; their Python implementations run locally.
 
 ## Languages
 
