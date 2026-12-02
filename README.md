@@ -2,7 +2,7 @@
 
 High school student in Türkiye preparing to study computer science in Europe. I build practical software for language learning and student needs, with an emphasis on readable code, testing and documentation.
 
-[LinkedIn](https://www.linkedin.com/in/ahmttyrlmz/)
+[LinkedIn](https://www.linkedin.com/in/ahmttyrlmz/) · [Portfolio source](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io)
 
 ## Selected projects
 
@@ -21,12 +21,12 @@ High school student in Türkiye preparing to study computer science in Europe. I
 
 | Project | Scope |
 | --- | --- |
-| [Abroad Application Tracker](docs/applications.html) | Local application records, deadlines and document checklists. |
-| [Turkish Morphology Playground](docs/morphology.html) | Interactive noun inflection using the Python engine in the browser. |
-| [Turkish Proverbs Explorer](docs/proverbs.html) | Search and explore the existing proverb dataset. |
-| [Algorithm Visualizer](docs/algorithms.html) | Visual comparison of BFS, DFS, Dijkstra and A* on a grid. |
+| [Abroad Application Tracker](https://github.com/ahmttyrlmz/abroad-application-tracker) | Local application records, deadlines and document checklists. |
+| [Turkish Morphology Playground](https://github.com/ahmttyrlmz/turkish-morphology) | Interactive noun inflection using the Python engine in the browser. |
+| [Turkish Proverbs Explorer](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io/blob/main/proverbs.html) | Search and explore the existing proverb dataset. |
+| [Algorithm Visualizer](https://github.com/ahmttyrlmz/algorithm-visualizer) | Visual comparison of BFS, DFS, Dijkstra and A* on a grid. |
 
-[Demo source and setup instructions](docs/README.md). The static prototypes are prepared for GitHub Pages; hosted availability has not yet been verified.
+The static prototypes have dedicated repositories and are prepared for GitHub Pages. Hosted availability has not yet been verified.
 
 ## Languages
 
