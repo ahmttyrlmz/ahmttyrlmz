@@ -8,11 +8,14 @@ High school student in Türkiye preparing to study computer science in Europe. I
 
 | Project | Description | Technologies |
 | --- | --- | --- |
+| [Recall Studio](https://github.com/ahmttyrlmz/recall-studio) · [Live app](https://ahmttyrlmz.github.io/apps/recall/) | Offline flashcard decks, spaced reviews, local progress and portable backups. | JavaScript, IndexedDB, PWA |
+| [Pocket Ledger](https://github.com/ahmttyrlmz/pocket-ledger) · [Live app](https://ahmttyrlmz.github.io/apps/ledger/) | Income/expense records, exact money calculations, category budgets and monthly reports. | JavaScript, IndexedDB, PWA |
 | [Turkish Suffix Engine](https://github.com/ahmttyrlmz/turkish-suffix-engine) | Rule-based Turkish word inflection with step-by-step explanations and a command-line interface. | Python, pytest |
 | [Turkish Proverbs API](https://github.com/ahmttyrlmz/turkish-proverbs-api) | REST API for Turkish proverbs, English translations and searchable cultural context. | Python, FastAPI, Docker |
 
 ## Technical interests
 
+- Mobile web applications, offline operation and reliable local data
 - Natural language processing and computational linguistics
 - API design, automated testing and continuous integration
 - Algorithms and educational software
@@ -30,6 +33,8 @@ High school student in Türkiye preparing to study computer science in Europe. I
 | [Network Freedom](https://github.com/ahmttyrlmz/network-freedom) | DNS, TCP and TLS diagnostic command-line toolkit. |
 
 The [interactive portfolio](https://ahmttyrlmz.github.io/) brings browser demonstrations together in one site. The REST API and native networking toolkit have labelled browser simulations; their Python implementations run locally.
+
+The mobile applications can be added to the home screen in supported browsers. Their data stays in the current browser profile; JSON exports provide independent backups. These projects include AI-assisted development, with tests and limitations documented in their repositories.
 
 ## Languages
 
