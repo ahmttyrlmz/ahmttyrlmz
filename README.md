@@ -17,7 +17,7 @@ High school student in Türkiye preparing to study computer science in Europe. I
 - API design, automated testing and continuous integration
 - Algorithms and educational software
 
-## Browser prototypes
+## Additional projects
 
 | Project | Scope |
 | --- | --- |
@@ -26,7 +26,11 @@ High school student in Türkiye preparing to study computer science in Europe. I
 | [Turkish Proverbs Explorer](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io/blob/main/proverbs.html) | Search and explore the existing proverb dataset. |
 | [Algorithm Visualizer](https://github.com/ahmttyrlmz/algorithm-visualizer) | Visual comparison of BFS, DFS, Dijkstra and A* on a grid. |
 
-The static prototypes have dedicated repositories and are prepared for GitHub Pages. Hosted availability has not yet been verified.
+| [Mini Search Engine](https://github.com/ahmttyrlmz/mini-search-engine) | Inverted indexing, BM25 and TF-IDF ranking. |
+| [Compression Lab](https://github.com/ahmttyrlmz/compression-lab) | Lossless RLE and Huffman compression with round-trip checks. |
+| [Network Freedom](https://github.com/ahmttyrlmz/network-freedom) | DNS, TCP and TLS diagnostic command-line toolkit. |
+
+The browser projects have dedicated repositories and are prepared for GitHub Pages. Hosted availability has not yet been verified.
 
 ## Languages
 
