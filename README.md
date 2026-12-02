@@ -25,7 +25,6 @@ High school student in Türkiye preparing to study computer science in Europe. I
 | [Turkish Morphology Playground](https://github.com/ahmttyrlmz/turkish-morphology) | Interactive noun inflection using the Python engine in the browser. |
 | [Turkish Proverbs Explorer](https://github.com/ahmttyrlmz/ahmttyrlmz.github.io/blob/main/proverbs.html) | Search and explore the existing proverb dataset. |
 | [Algorithm Visualizer](https://github.com/ahmttyrlmz/algorithm-visualizer) | Visual comparison of BFS, DFS, Dijkstra and A* on a grid. |
-
 | [Mini Search Engine](https://github.com/ahmttyrlmz/mini-search-engine) | Inverted indexing, BM25 and TF-IDF ranking. |
 | [Compression Lab](https://github.com/ahmttyrlmz/compression-lab) | Lossless RLE and Huffman compression with round-trip checks. |
 | [Network Freedom](https://github.com/ahmttyrlmz/network-freedom) | DNS, TCP and TLS diagnostic command-line toolkit. |
