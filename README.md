@@ -13,4 +13,15 @@ Final-year Information Technology student in Türkiye and a student intern in Pr
 - **[Turkish Suffix Engine](https://github.com/ahmttyrlmz/turkish-suffix-engine)** · [Live playground](https://ahmttyrlmz.github.io/labs/morphology/)  
   A rule-based Python project that explains its choices. Compare `kitap → kitaplar` and `saat → saatler` to see the usual vowel rule and an exception.
 
+<details>
+<summary>See the apps in action</summary>
+
+<p>
+<a href="https://ahmttyrlmz.github.io/apps/recall/"><img src="assets/recall-studio.webp" width="145" alt="Recall Studio review with a sample flashcard"></a>
+<a href="https://ahmttyrlmz.github.io/apps/ledger/"><img src="assets/pocket-ledger.webp" width="125" alt="Pocket Ledger category budget with sample data"></a>
+<a href="https://ahmttyrlmz.github.io/labs/morphology/"><img src="assets/turkish-suffix-engine.webp" width="275" alt="Turkish Morphology Playground explaining how kitap becomes kitaplarda"></a>
+</p>
+
+</details>
+
 The two mobile web apps keep data in the current browser and offer backups. The portfolio labels API and networking simulations separately from their local Python implementations. Some projects were developed with AI assistance; their repositories document tests and limitations.
